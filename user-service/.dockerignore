@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+# REMOVE this if using npm ci:
+# package-lock.json
+.env
